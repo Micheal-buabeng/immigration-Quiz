@@ -67,6 +67,249 @@
 }
 
 
+
+
+/* ============================================
+   MEDIA-QUERY.CSS — immigration.html (home page)
+   ============================================ */
+
+
+/* ── TABLET (max-width: 1024px) ── */
+@media (max-width: 1024px) {
+
+    body {
+        overflow-y: auto;
+        overflow-x: hidden;
+        height: auto;
+    }
+
+    header {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 14px;
+        gap: 10px;
+    }
+
+    .image {
+        width: 130px;
+        height: 130px;
+    }
+
+    .head {
+        font-size: 2rem;
+        margin-top: 0;
+        text-align: center;
+    }
+
+    p {
+        font-size: 1.2rem;
+        text-indent: 0;
+        text-align: center;
+    }
+
+    .mode-container {
+        top: 16px;
+        right: 60px;
+    }
+
+    /* Cards wrap on tablet */
+    .selected-buttons {
+        flex-wrap: wrap;
+        justify-content: center;
+        transform: none;
+        gap: 16px;
+        padding: 10px 20px 40px;
+    }
+
+    button {
+        width: 280px;
+        height: 180px;
+        font-size: 1.2rem;
+    }
+
+    /* Modal */
+    #modal {
+        width: 85%;
+        height: auto;
+        padding: 30px;
+    }
+
+    #modal-title { font-size: 2.2rem; }
+
+    .subtopic-btn {
+        height: 75px;
+        font-size: 1.6rem;
+    }
+}
+
+
+/* ── MOBILE (max-width: 768px) ── */
+@media (max-width: 768px) {
+
+    body {
+        overflow-y: auto;
+        overflow-x: hidden;
+        height: auto;
+    }
+
+    /* OVERLAY — fits any phone screen */
+    #overlay {
+        padding: 24px 16px;
+        text-align: center;
+        overflow-y: auto;
+    }
+
+    #overlay h1 {
+        font-size: 1.3rem;
+        text-align: center;
+        padding: 0 10px;
+    }
+
+    #overlay h4 {
+        font-size: 0.95rem;
+        text-align: center;
+    }
+
+    #overlay img {
+        width: 110px;
+        height: 110px;
+        padding: 8px;
+    }
+
+    /* HEADER */
+    header {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 12px 10px;
+        gap: 6px;
+    }
+
+    .image {
+        width: 80px;
+        height: 80px;
+    }
+
+    .head {
+        font-size: 1.2rem;
+        margin-top: 0;
+        text-align: center;
+    }
+
+    p {
+        font-size: 0.9rem;
+        text-indent: 0;
+        text-align: center;
+        padding: 0 8px;
+    }
+
+    .mode-container {
+        top: 14px;
+        right: 16px;
+    }
+
+    /* TOPIC CARDS — stack vertically on mobile */
+    .selected-buttons {
+        flex-direction: column;
+        align-items: center;
+        transform: none;
+        margin-top: 12px;
+        gap: 12px;
+        padding: 0 14px 50px;
+    }
+
+    .selected-buttons > div {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: relative;
+    }
+
+    button {
+        width: 100%;
+        height: auto;
+        min-height: 75px;
+        padding: 18px 48px;
+        font-size: 1rem;
+        text-align: center;
+    }
+
+    svg {
+        width: 32px;
+        height: 32px;
+        padding: 8px;
+    }
+
+    /* MODAL */
+    #modal {
+        width: 95%;
+        height: auto;
+        max-height: 88vh;
+        overflow-y: auto;
+        padding: 20px 14px;
+        background-size: cover;
+    }
+
+    #modal-title {
+        font-size: 1.4rem;
+        margin-bottom: 12px;
+    }
+
+    #modal-subtopics { gap: 8px; }
+
+    .subtopic-btn {
+        height: 58px;
+        font-size: 0.95rem;
+        padding: 10px;
+    }
+}
+
+
+/* ── SMALL MOBILE — Infinix Smart 7 and similar (max-width: 480px) ── */
+@media (max-width: 480px) {
+
+    /* OVERLAY */
+   
+}
+
+
+/* ── VERY SMALL (max-width: 360px) — covers Infinix Smart 7 exactly ── */
+@media (max-width: 360px) {
+
+    #overlay h1 { font-size: 1rem; }
+
+    #overlay img {
+        width: 75px;
+        height: 75px;
+    }
+
+    .head { font-size: 0.92rem; }
+    p { font-size: 0.78rem; }
+
+    button {
+        min-height: 62px;
+        font-size: 0.82rem;
+        padding: 14px 38px;
+    }
+
+    .subtopic-btn {
+        height: 48px;
+        font-size: 0.8rem;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
 /* ── MOBILE (max-width: 768px) ── */
 @media (max-width: 768px) {
 
